@@ -8,7 +8,7 @@ Rather than using Supabase's Python client library, we are using SQLAlchemy ORM 
 The database credentials are in a Google Drive. Contact Tung, Wilson, or Tony for access (read+write).
 
 ## Scraping
-# Running spiders to scrape data
+### Running spiders to scrape data
 
 In the first web_scraping folder (ls should return scrapy.cfg and another web_scraping folder). Run
 ```
@@ -18,7 +18,7 @@ For example:
 ```
 scrapy crawl searchspider
 ```
-# Crawl results
+### Crawl results
 Depending on the spider, a .json file will be created/rewritten in web_crawling/jsons.
 
 Currently:
@@ -26,7 +26,7 @@ Currently:
 - munispider --> municipalities.json (state, municipality, url)
 - searchspider --> parking_code.json (state, municipality, state_url, parking_code)
 
-# searchspider
+### searchspider
 Loops through every entry of municipalities.json and follows the URL for the municipality.
 
 Using scrapy-playwright, for each request it:
